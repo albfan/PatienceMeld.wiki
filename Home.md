@@ -8,4 +8,4 @@ Here you can see what this project is all about:
 * [Synchronized with rsync and friends](https://github.com/nenopera/PatienceMeld/wiki/Synchronized-with-rsync-and-friends)
 * [Using algorithm patience](https://github.com/nenopera/PatienceMeld/wiki/Using-algorithm-patience)
 * [Compare dir is another story](https://github.com/nenopera/PatienceMeld/wiki/Compare-dirs-is-another-story)
-* [Puzzle fun with levenstein distance](https://github.com/nenopera/PatienceMeld/wiki/Puzzle-fun-whith-levenstein-distance)
+* [Puzzle fun with levensthein distance](https://github.com/nenopera/PatienceMeld/wiki/Puzzle-fun-whith-levensthein-distance)

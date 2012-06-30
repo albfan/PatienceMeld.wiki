@@ -6,7 +6,9 @@ and find differences.
 
 But when finally you change something in any of those files you must close meld and launch again that command line, which is not an elegant way to operate -if you need to do more than once is really annoying-.
 
-plugin can be some king of filter or preprocess who let meld reveal the underlying differences between files or directories.
+plugin can be some kind of filter or preprocess who let meld reveal the underlying differences between files or directories. 
+
+(e.g: preprocess to xls with catdoc on open and refresh file and do something reversed on save file)
 
 Note that there is nothing implemented about this idea, It's only a proposal, but closed to acomplish due to that command line does its job really well.
 

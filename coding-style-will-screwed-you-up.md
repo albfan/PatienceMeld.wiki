@@ -1,6 +1,6 @@
 - Oh, come on, somebody autocomplete all the if/else with curly braces...
 - Hey, are you using tabs or spaces to indent?
-- Trust me *meld*, an space+newline between while(true) and { has few relevance compared with replace ++i with i++, don't warn me about that.
+- Trust me **meld**, an space+newline between while(true) and { has few relevance compared with replace ++i with i++, don't warn me about that.
 
 Sounds familiar? Actually not all the differences matter between files. Meld does this pretty well, filtering text, spaces, comments, but have some problems filtering newlines and other patterns. 
 

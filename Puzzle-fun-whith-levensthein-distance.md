@@ -8,4 +8,4 @@ This would be our vimlovers only chance, but with X around, trust me, there must
 
 Problem and solution comes hands on. I found that the visual representation of what many algorithm do is find a right path in a levensthein distance graph, so we need some kind of levensthein graph path editor to see and modify the starting solution from our choosed algorithm, highlighting as many alternative solutions which can help us to find the perfect solution, an avoid inmerse us in a matrix path hell.
 
-I have some awnful and primitive levenstein path editor in other languages, when I have something in python you could see if this is or not a handy solution. I think it is. 
+I have some awnful and primitive [levenstein path editor](https://github.com/albfan/chunkEditor) in other languages, when I have something in python you could see if this is or not a handy solution. I think it is. 
